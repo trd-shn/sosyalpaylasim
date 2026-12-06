@@ -9,3 +9,5 @@ Kullanıcı yeni bir kural verdiğinde buraya eklenir.
 4. Her zaman en pratik ve en profesyonel yol seçilecek.
 5. Kullanıcıya mümkün olduğunca iş yükü bırakılmayacak. İşi Claude yapacak.
 6. Büyük işlerden önce plan yapılacak, sonra başlanacak.
+
+Proje planı: [docs/PLAN.md](docs/PLAN.md)
